@@ -3,7 +3,7 @@
 Collects headlines from 18 Czech news and tabloid feeds.
 
 [![ci](https://github.com/koprjaa/czech-tabloid-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/koprjaa/czech-tabloid-scraper/actions/workflows/ci.yml)
-![license](https://img.shields.io/badge/license-MIT-A31F34?style=flat-square)
+![license](https://img.shields.io/badge/license-AGPL--3.0-A31F34?style=flat-square)
 
 It downloads the RSS and Atom feeds of Czech news, tabloid and tech sites (Blesk, Novinky, iDNES, Root.cz and others) and writes all headlines to one UTF-8 text file. Navigation labels and very short titles are filtered out. The source list is the `FEEDS` constant in `src/lib.rs`.
 
@@ -29,4 +29,4 @@ Output goes to `scraped_output/titles_YYYYMMDD_HHMMSS.txt` in the current workin
 
 ## License
 
-[MIT](LICENSE)
+[AGPL-3.0-or-later](LICENSE)

@@ -2,15 +2,14 @@
 # File: Cargo.toml
 # Description: Rust package and minimal dependency declarations.
 # Author: Jan Alexandr Kopřiva
-# License: MIT
-
+# License: AGPL-3.0-or-later
 [package]
 name = "czech-tabloid-scraper"
 version = "1.0.0"
 edition = "2021"
 rust-version = "1.88"
 authors = ["Jan Alexandr Kopřiva <jan.alexandr.kopriva@gmail.com>"]
-license = "MIT"
+license = "AGPL-3.0-or-later"
 description = "Collects headlines from 18 Czech news and tabloid feeds."
 
 [[bin]]

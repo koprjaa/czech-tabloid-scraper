@@ -2,8 +2,7 @@
 // File: tests/audit.rs
 // Description: Adversarial regression cases captured from the reference implementation.
 // Author: Jan Alexandr Kopřiva
-// License: MIT
-
+// License: AGPL-3.0-or-later
 use czech_tabloid_scraper::*;
 fn unhex(hex: &str) -> Vec<u8> {
     (0..hex.len())
