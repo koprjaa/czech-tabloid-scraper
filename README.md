@@ -5,14 +5,14 @@ Collects headlines from 18 Czech news and tabloid feeds.
 [![ci](https://github.com/koprjaa/czech-tabloid-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/koprjaa/czech-tabloid-scraper/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-AGPL--3.0-A31F34?style=flat-square)
 
+## What it does
+
 It downloads the RSS and Atom feeds of Czech news, tabloid and tech sites (Blesk, Novinky, iDNES, Root.cz and others) and writes all headlines to one UTF-8 text file. Navigation labels and very short titles are filtered out. The source list is the `FEEDS` constant in `src/lib.rs`.
 
 ## Install
 
 Needs a stable Rust toolchain.
 
-```bash
-cargo build --release
 ```bash
 cargo install --path .
 ```
